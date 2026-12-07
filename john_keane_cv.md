@@ -16,7 +16,13 @@ Product owner/manager with 15+ years of enterprise software experience. Looking 
 
 # Experience
 
-## Product Owner \| 2016 &mdash; \| Equiniti Credit Services, Harrogate
+## Manager, Product Management \| 2022 &mdash; \| Certinia, Harrogate
+
+## Senior Product Manager \| 2022 \| Certinia, Harrogate
+
+## Product Manager II \| 2020 &mdash; 2022 \| Certinia, Harrogate
+
+## Product Owner \| 2016 &mdash; 2020 \| Equiniti Credit Services, Harrogate
 
 -   Leader of a cross-functional, distributed scrum team (typically 8 developers / designers / QA)
 
