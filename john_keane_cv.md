@@ -16,7 +16,13 @@ Product owner/manager with 15+ years of enterprise software experience. Looking 
 
 # Experience
 
-## Product Owner \| 2016 &mdash; \| Equiniti Credit Services, Harrogate
+## Manager, Product Management \| 2022 &mdash; \| Certinia, Harrogate
+
+## Senior Product Manager \| 2022 \| Certinia, Harrogate
+
+## Product Manager II \| 2020 &mdash; 2022 \| Certinia, Harrogate
+
+## Product Owner \| 2016 &mdash; 2020 \| Equiniti Credit Services, Harrogate
 
 -   Leader of a cross-functional, distributed scrum team (typically 8 developers / designers / QA)
 
@@ -94,7 +100,7 @@ Product owner/manager with 15+ years of enterprise software experience. Looking 
 
 # Other
 
-I've hand-coded websites and built websites on top of content management systems (e.g. www.jobstream.com, www.maxrushden.com). I\'ve helped small businesses with their web presence (e.g. www.rebeccalouiselaw.com, www.laurajanescott.co.uk). I have blogs at www.pjohnkeane.com and www.biscuitsforcheese.co.uk. I'm on twitter at @pjohnkeane.
+I've hand-coded websites and built websites on top of content management systems (e.g. www.jobstream.com, www.maxrushden.com). I\'ve helped small businesses with their web presence (e.g. www.rebeccalouiselaw.com, www.laurajanescott.co.uk). I have blogs at www.pjohnkeane.com and www.biscuitsforcheese.co.uk.
 
 Along with two friends in the education sector, I designed and prototyped an innovative SaaS (web app and MongoDB) tool that helps students to learn problem-solving techniques.
 
@@ -103,9 +109,5 @@ Actively involved with ProductTank Yorkshire.
 # Contact details
 
  * Full name: Patrick John Keane
- * Address: 24 Valley Road, Harrogate, HG2 0JQ
- * Tel: 07739 943258
  * Email: john@pjohnkeane.com
  * LinkedIn: https://uk.linkedin.com/in/pjohnkeane
- * Twitter: @pjohnkeane
- * Skype: pjohnkeane
