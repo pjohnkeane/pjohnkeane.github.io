@@ -109,9 +109,6 @@ Actively involved with ProductTank Yorkshire.
 # Contact details
 
  * Full name: Patrick John Keane
- * Address: 24 Valley Road, Harrogate, HG2 0JQ
- * Tel: 07739 943258
  * Email: john@pjohnkeane.com
  * LinkedIn: https://uk.linkedin.com/in/pjohnkeane
  * Twitter: @pjohnkeane
- * Skype: pjohnkeane
