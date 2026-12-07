@@ -100,7 +100,7 @@ Product owner/manager with 15+ years of enterprise software experience. Looking 
 
 # Other
 
-I've hand-coded websites and built websites on top of content management systems (e.g. www.jobstream.com, www.maxrushden.com). I\'ve helped small businesses with their web presence (e.g. www.rebeccalouiselaw.com, www.laurajanescott.co.uk). I have blogs at www.pjohnkeane.com and www.biscuitsforcheese.co.uk. I'm on twitter at @pjohnkeane.
+I've hand-coded websites and built websites on top of content management systems (e.g. www.jobstream.com, www.maxrushden.com). I\'ve helped small businesses with their web presence (e.g. www.rebeccalouiselaw.com, www.laurajanescott.co.uk). I have blogs at www.pjohnkeane.com and www.biscuitsforcheese.co.uk.
 
 Along with two friends in the education sector, I designed and prototyped an innovative SaaS (web app and MongoDB) tool that helps students to learn problem-solving techniques.
 
@@ -111,4 +111,3 @@ Actively involved with ProductTank Yorkshire.
  * Full name: Patrick John Keane
  * Email: john@pjohnkeane.com
  * LinkedIn: https://uk.linkedin.com/in/pjohnkeane
- * Twitter: @pjohnkeane
